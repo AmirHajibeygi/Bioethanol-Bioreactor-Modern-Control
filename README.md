@@ -5,6 +5,28 @@
 
 ---
 
+<div align="center">
+
+<img src="figures/process-configurations.png" alt="Process configurations studied for the bioethanol bioreactor." width="680">
+
+<sub>Process configurations studied for the bioethanol bioreactor.</sub>
+
+</div>
+
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Problem** | How can interacting variables in a bioethanol bioreactor be regulated? |
+| **Method** | Develop a nonlinear model and compare multiloop, LQR and observer-based control in MATLAB/Simulink. |
+| **Result and scope** | The repository includes scenario-specific sensitivity and controller responses; the findings are simulation-based. |
+
+**Contents:** [Project overview](#project-overview) · [Process configurations](#process-configurations) · [Nonlinear process model](#nonlinear-process-model) · [Operating point and linearization](#operating-point-and-linearization) · [Open-loop sensitivity analysis](#open-loop-sensitivity-analysis) · [Multiloop control](#multiloop-control) · [LQR state-feedback control](#lqr-state-feedback-control) · [Observer-based control](#observer-based-control) · [Repository structure](#repository-structure) · [Running the project](#running-the-project) · [Limitations](#limitations)
+
+**Related projects:** [photobioreactor nonlinear control](https://github.com/AmirHajibeygi/Photobioreactor-Nonlinear-Control)
+
+---
+
 ## Project overview
 
 This project studies the dynamic behavior and control of a continuous bioreactor producing bioethanol. A nonlinear mass- and energy-balance model is implemented in MATLAB/Simulink, analyzed around an operating point, and used to compare multiloop controllers with state-space control and estimation.
