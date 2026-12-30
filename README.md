@@ -1,5 +1,10 @@
 # Dynamic Modeling and Modern Control of a Continuous Bioethanol Bioreactor
 
+**BIOPROCESSES · MODERN CONTROL**  
+[Research portfolio](https://github.com/AmirHajibeygi) · [All projects](https://github.com/AmirHajibeygi?tab=repositories)
+
+---
+
 ## Project overview
 
 This project studies the dynamic behavior and control of a continuous bioreactor producing bioethanol. A nonlinear mass- and energy-balance model is implemented in MATLAB/Simulink, analyzed around an operating point, and used to compare multiloop controllers with state-space control and estimation.
